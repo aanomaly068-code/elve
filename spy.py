@@ -32,7 +32,7 @@ REC_MAX_SECONDS  = 300                       # hard cap per recording
 REC_MAX_BYTES    = 40 * 1024 * 1024          # hard cap, auto-stops
 POLL_SLEEP       = 2.5                       # base poll interval (+jitter)
 CMD_MAX_AGE      = 120                       # ignore text commands older than this
-ALLOWED_USER_IDS = []                        # <<< FILL THIS IN. empty = anyone can drive the bot
+ALLOWED_USER_IDS = [8769049081]                        # <<< FILL THIS IN. empty = anyone can drive the bot
 # ----------------------------------------------
 
 # ---------------- CAMERA CONFIG ----------------
