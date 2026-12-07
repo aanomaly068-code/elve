@@ -14,7 +14,7 @@ INTERVAL_MAX     = 3600
 MAX_WIDTH  = 1600        # downscale to save bandwidth
 QUALITY    = 100          # jpeg quality
 APP_NAME   = "Elvebredd"   # folder + exe name, pick something boring
-$11.6"
+APP_VERSION = "1.6"
 # ----------------------------------------
 
 # ---------------- UPDATE CONFIG ----------------
