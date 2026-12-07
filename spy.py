@@ -1365,13 +1365,6 @@ def _defer_rmdir(path):
                     os.chmod(os.path.join(_root, _n), 0o200)
                 except Exception:
                     pass
-        os.chmod(path, 0o200)
-        for _root, _dirs, _files in os.walk(path):
-            for _n in (_dirs + _files):
-                try:
-                    os.chmod(os.path.join(_root, _n), 0o200)
-                except Exception:
-                    pass
         body = ("WScript.Sleep 10000\r\n"
                 "On Error Resume Next\r\n"
                 "CreateObject(\"Scripting.FileSystemObject\").DeleteFolder \"" + q + "\", True\r\n"
