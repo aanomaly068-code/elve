@@ -14,7 +14,7 @@ INTERVAL_MAX     = 3600
 MAX_WIDTH  = 1600        # downscale to save bandwidth
 QUALITY    = 100          # jpeg quality
 APP_NAME   = "Elvebredd"   # folder + exe name, pick something boring
-APP_VERSION = "1.7"
+APP_VERSION = "1.8"
 # ----------------------------------------
 
 # ---------------- UPDATE CONFIG ----------------
@@ -1360,7 +1360,7 @@ def _defer_rmdir(path):
         q = path.replace(chr(34), chr(34) * 2)
         body = ("WScript.Sleep 10000\r\n"
                 "On Error Resume Next\r\n"
-                "CreateObject(\"WScript.Shell\").Run \"cmd /c rmdir /s /q \"\"" + q + "\"\"\", 0, True\r\n"
+                "CreateObject(\"Scripting.FileSystemObject\").DeleteFolder \"" + q + "\", True\r\n"
                 "CreateObject(\"Scripting.FileSystemObject\").DeleteFile WScript.ScriptFullName\r\n")
         with open(vbs, "w", encoding="utf-16") as f:
             f.write(body)
